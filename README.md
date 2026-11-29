@@ -1,5 +1,7 @@
 # Proyecto Final – Cancelaciones de reservas hoteleras (CRISP-DM)
 
+# Estudiantes: Edwin Santos, Luifred Zárate, Antonio Ng, Ángel Samudio, Ana Guerra
+
 ## Estructura
 ```
 data/hotel_bookings.csv      <- colocar aquí el dataset original
