@@ -20,7 +20,6 @@ Se implementó validación cruzada estratificada de cinco particiones (*Stratifi
 |---|---|
 | `Fase4_Modelado_HotelBookings.ipynb` | Notebook con la implementación y experimentación de los algoritmos. |
 | `preprocessing.py` | Funciones de preparación y procesamiento de datos. |
-| `Informe_Fase4_Modelado_Ajustado.docx` | Informe académico de la fase. |
 | `resultados/` | Archivos CSV con resultados de validación y análisis de sensibilidad. |
 | `modelos/` | Modelos entrenados en formato JOBLIB y metadatos del experimento. |
 
