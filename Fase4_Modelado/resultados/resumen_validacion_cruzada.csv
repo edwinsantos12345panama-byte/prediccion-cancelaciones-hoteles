@@ -1,0 +1,4 @@
+modelo,f1_cv_promedio,f1_cv_std,f1_train_cv,mejores_hiperparametros
+Random_Forest,0.6152798191406463,0.0045771254746473,0.6492806301824782,"{'classifier__max_depth': 16, 'classifier__min_samples_leaf': 5}"
+Regresion_logistica,0.5822519367153717,0.0042371365100318,0.5826060152508992,{'classifier__C': 0.1}
+SVM_lineal,0.5813342868097096,0.0035168069270427,0.5820837327662124,{'classifier__C': 0.1}
